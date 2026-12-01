@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a cosy gardening game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-flower">🌻</span><div><h1>Sunpatch Garden</h1><p>Plant · Water · Grow · Harvest · Sell</p></div></div>
+    <div id="header-pills" class="header-pills"></div>
+    <div class="top-actions">
+      <button id="end-day" class="primary-btn">🌙 End Day (E)</button>
+      <button id="help-btn">? Help</button>
+      <button id="sound-btn">🔊 Sound</button>
+      <button id="new-btn">↺ New Game</button>
+    </div>
+  </header>
+  <div id="calendar"></div>
+  <main class="layout">
+    <section class="garden-card">
+      <canvas id="garden" width="800" height="500" aria-label="Garden beds. Click a bed to use the selected tool."></canvas>
+      <div id="plot-info" class="plot-info"></div>
+      <div id="log" class="log" aria-live="polite"></div>
+    </section>
+    <aside class="side">
+      <section class="panel"><h2>🧰 Tools</h2><div id="tools" class="tools"></div><p class="muted small">Keys 1-5 · arrows move · Space uses tool</p></section>
+      <section class="panel"><h2>🧺 Harvest basket</h2><div id="basket"></div><button class="wide-btn" data-action="sell-all">Sell everything</button></section>
+      <section class="panel"><h2>📋 Orders — bonus coins</h2><div id="orders"></div></section>
+      <section class="panel"><h2>🌱 Seed shop &amp; seeds</h2><div id="seed-shop"></div></section>
+      <section class="panel"><h2>🏅 Achievements</h2><div id="achievements" class="badges"></div></section>
+    </aside>
+  </main>
+  <footer class="footer">Sunpatch Garden — an original cosy gardening game. Seasons change every 7 days: plant for the season, keep soil watered, and chase the orders.</footer>
+</div>
+<div id="overlay"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
